@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My timetable</title>
+  <style>
+body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    
+    .timetable {
+      display: grid;
+      grid-template-columns: 1/7;
+      grid-template-rows: 60px repeat(5, 100px);
+      gap: 5px;
+      background: rgb(151, 153, 155);
+      padding: 10px;
+      border-radius: 8px;
+    }
+
+    
+    .header {
+      background: #7889b6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    
+    .day {
+      background: #b31212;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      
+    }
+
+    
+    .lesson {
+      background: #3e8adc;
+      padding: 5px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .math { background: #b07cff; }
+    .pe { background: #ffb163; }
+    .english { background: #ffcccc; }
+
+  
+
+  </style>
+</head>
+<body>
+    <h1>2F-4</h1>
+    <div class="timetable">
+          <div class="header"></div>
+          <div class="header">Monday</div>
+          <div class="header">Tuesday</div>
+          <div class="header">Wensday</div>
+          <div class="header">Thursday</div>
+          <div class="header">Friday</div>
+    
+   
+    <div class="day">1 lesson</div>
+          <div class="header"></div>
+          <div class="header">Web</div>
+          <div class="header">english</div>
+          <div class="header">Web</div>
+          <div class="header">Math</div>
+   
+     <div class="day">2 lesson</div>
+          <div class="header"></div>
+          <div class="header">Web</div>
+          <div class="header">ep</div>
+    
+    <div class="day">3 lesson</div>
+        <div class="header"></div>
+          <div class="header">KAT</div>
+          <div class="header">Math</div>
+          <div class="header">Web </div>
+          <div class="header">Web</div>
+    
+    <div class="day">4 lesson</div>
+        <div class="header"></div>
+          <div class="header">KAT</div>
+          <div class="header">Math</div>
+          <div class="header">Web </div>
+          <div class="header">educational hour</div>
+          <div class="header">Turkish</div>
+          <div class="header">Math</div>
+    
+    <div class="day">5 lesson</div>
+        <div class="header"></div>
+          <div class="header">KAT</div>
+          <div class="header">Web</div>
+          <div class="header">Math</div>
+          <div class="header">ep</div>
+          <div class="header">Web</div>
+          <div class="header">Math</div>
+    </div>
+</body>
+</html>
